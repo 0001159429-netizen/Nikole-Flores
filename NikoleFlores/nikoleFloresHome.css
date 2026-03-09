@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+    body{
+    font-family: 'Poppins', sans-serif;
+}
+}
+
+/* estilo do topo */
+header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    background-color:#fff;
+}
+
+/* logo */
+header h1 img{
+    height:60px;
+}
+
+/* menu */
+nav{
+    display:flex;
+    gap:100px;
+    
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+    font-size:16px;
+    transition:0.3s;
+}
+
+/* efeito ao passar o mouse */
+nav a:hover{
+    color:#e91e63;
+}
+
+/* barra de pesquisa */
+form input{
+    padding:8px 12px;
+    border-radius:20px;
+    border:1px solid #ccc;
+}
+
+/* icones */
+.icones-topo{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.icones-topo a{
+    color:#333;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.icones-topo a:hover{
+    color:#e91e63;
+}
+
+/* seção de beneficios */
+.beneficios{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    list-style:none;
+    padding:20px;
+    background-color:#f8f8f8;
+}
+
+/* cada item */
+.beneficios li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:15px;
+    color:#333;
+}
+
+/* icones */
+.beneficios i{
+    font-size:20px;
+    color:#e91e63;
+}
+
+
+.banner img{
+    width:85%;
+    transition:0.5s;
+    display:block;
+    margin:auto;
+}
+
+.banner img:hover{
+    transform:scale(1.05);
+}
+
+
+.categorias{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:30px;
+    padding:40px;
+    justify-items:center;
+}
+
+/* card da categoria */
+.categoria{
+    text-decoration:none;
+    color:#333;
+    text-align:center;
+    width:85%;
+    transition:0.3s;
+}
+
+/* efeito levantar */
+.categoria:hover{
+    transform:translateY(-8px);
+}
+
+/* imagem circular */
+.categoria img{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%; /* transforma em círculo */
+    box-shadow:0 6px 15px rgba(0,0,0,0.15);
+    transition:0.4s;
+}
+
+/* zoom */
+.categoria img:hover{
+    transform:scale(1.07);
+}
+
+/* título */
+.categoria h2{
+    margin-top:12px;
+    font-size:16px;
+    font-weight:600;
+}
